@@ -2,29 +2,13 @@
 
 <div align="center">
 
-![AI Travel Planner Banner](https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=400&fit=crop)
-
-**An intelligent, full-stack travel planning assistant powered by AI**
-
-_Plan your entire trip using natural language - find flights, hotels, activities with real-time data and track everything live!_
-
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.128-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com)
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python)](https://python.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript)](https://typescriptlang.org)
-[![LangChain](https://img.shields.io/badge/LangChain-AI_Agent-green?style=for-the-badge)](https://langchain.com)
-
-[Features](#-features) • [Demo](#-screenshots) • [Installation](#-installation) • [API Setup](#-api-setup) • [Tech Stack](#-tech-stack)
-
-</div>
-
 ---
 
 ## 👨‍💻 Author
 
-**Pratham Makhija**
+**Suryansh Singh**
 
-[![GitHub](https://img.shields.io/badge/GitHub-prthmmkhija1-181717?style=for-the-badge&logo=github)](https://github.com/prthmmkhija1)
+[github.com/suryansh-851](https://github.com/suryansh-851)
 
 ---
 
@@ -32,8 +16,8 @@ _Plan your entire trip using natural language - find flights, hotels, activities
 
 ### 🤖 AI-Powered Trip Planning
 
-| Feature                       | Description                                                           |
-| ----------------------------- | --------------------------------------------------------------------- |
+| Feature                             | Description                                                           |
+| ----------------------------------- | --------------------------------------------------------------------- |
 | **Natural Language Planning** | Describe your trip in plain English - AI creates complete itineraries |
 | **LangChain ReAct Agent**     | Intelligent agent that reasons and acts to find the best options      |
 | **Groq LLM (Llama 3.3 70B)**  | Ultra-fast AI responses with state-of-the-art language model          |
@@ -44,8 +28,8 @@ _Plan your entire trip using natural language - find flights, hotels, activities
 
 ### 🔐 Authentication & User Management
 
-| Feature                  | Description                                               |
-| ------------------------ | --------------------------------------------------------- |
+| Feature                        | Description                                               |
+| ------------------------------ | --------------------------------------------------------- |
 | **Google OAuth Sign-In** | One-click login with your Google account                  |
 | **Demo Account**         | Try the app instantly without registration                |
 | **Email Registration**   | Traditional signup with email and password                |
@@ -54,8 +38,8 @@ _Plan your entire trip using natural language - find flights, hotels, activities
 
 ### ✈️ Real-Time Travel Data
 
-| Feature                      | API                                 | Free Tier       |
-| ---------------------------- | ----------------------------------- | --------------- |
+| Feature                            | API                                 | Free Tier       |
+| ---------------------------------- | ----------------------------------- | --------------- |
 | **Flight Search & Status**   | Amadeus API                         | 2,000 req/month |
 | **Flight Delay Predictions** | Amadeus API                         | Included        |
 | **Hotel Search**             | Hotels.com/Booking.com via RapidAPI | 500 req/month   |
@@ -63,8 +47,8 @@ _Plan your entire trip using natural language - find flights, hotels, activities
 
 ### 📍 Live Tracking System
 
-| Feature                      | Technology                | Cost      |
-| ---------------------------- | ------------------------- | --------- |
+| Feature                            | Technology                | Cost      |
+| ---------------------------------- | ------------------------- | --------- |
 | **User Location Tracking**   | Browser Geolocation API   | FREE      |
 | **Real-time Trip Progress**  | WebSocket + FastAPI       | FREE      |
 | **Interactive Maps**         | OpenStreetMap + Leaflet   | FREE      |
@@ -72,8 +56,8 @@ _Plan your entire trip using natural language - find flights, hotels, activities
 
 ### 💰 Budget & Alerts
 
-| Feature                  | Description                                                      |
-| ------------------------ | ---------------------------------------------------------------- |
+| Feature                        | Description                                                      |
+| ------------------------------ | ---------------------------------------------------------------- |
 | **Budget Tracker**       | Track expenses across 7 categories (flights, hotels, food, etc.) |
 | **Price Alerts**         | Get notified when flight/hotel prices drop                       |
 | **Notifications Center** | Centralized notification management                              |
@@ -81,8 +65,8 @@ _Plan your entire trip using natural language - find flights, hotels, activities
 
 ### 🎨 Modern UI/UX
 
-| Feature                    | Description                                         |
-| -------------------------- | --------------------------------------------------- |
+| Feature                          | Description                                         |
+| -------------------------------- | --------------------------------------------------- |
 | **3D Card Carousel**       | Beautiful destination cards with tilt effects       |
 | **Discover Dropdown**      | Search destinations with 8 popular quick picks      |
 | **Explore Menu**           | Quick access to Trip Progress, GPS, Budget & Alerts |
@@ -308,8 +292,8 @@ npm run dev
 
 ### Getting API Keys (All FREE Tiers)
 
-| API              | Sign Up                                                        | Free Limits        |
-| ---------------- | -------------------------------------------------------------- | ------------------ |
+| API                    | Sign Up                                                       | Free Limits        |
+| ---------------------- | ------------------------------------------------------------- | ------------------ |
 | **Groq**         | [console.groq.com](https://console.groq.com)                   | Generous free tier |
 | **Amadeus**      | [developers.amadeus.com](https://developers.amadeus.com)       | 2,000 req/month    |
 | **RapidAPI**     | [rapidapi.com](https://rapidapi.com)                           | Varies by API      |
@@ -324,8 +308,8 @@ npm run dev
 
 ### Authentication
 
-| Method | Endpoint             | Description       |
-| ------ | -------------------- | ----------------- |
+| Method | Endpoint               | Description       |
+| ------ | ---------------------- | ----------------- |
 | POST   | `/api/auth/register` | Register new user |
 | POST   | `/api/auth/login`    | User login        |
 | POST   | `/api/auth/logout`   | User logout       |
@@ -333,8 +317,8 @@ npm run dev
 
 ### Trip Planning
 
-| Method | Endpoint          | Description      |
-| ------ | ----------------- | ---------------- |
+| Method | Endpoint            | Description      |
+| ------ | ------------------- | ---------------- |
 | POST   | `/api/plan`       | AI trip planning |
 | GET    | `/api/trips`      | Get user trips   |
 | POST   | `/api/trips`      | Save trip        |
@@ -342,8 +326,8 @@ npm run dev
 
 ### Travel Services
 
-| Method | Endpoint              | Description       |
-| ------ | --------------------- | ----------------- |
+| Method | Endpoint                | Description       |
+| ------ | ----------------------- | ----------------- |
 | POST   | `/api/flights/search` | Search flights    |
 | POST   | `/api/flights/status` | Flight status     |
 | POST   | `/api/hotels`         | Search hotels     |
@@ -351,8 +335,8 @@ npm run dev
 
 ### Budget & Alerts
 
-| Method | Endpoint                       | Description      |
-| ------ | ------------------------------ | ---------------- |
+| Method | Endpoint                         | Description      |
+| ------ | -------------------------------- | ---------------- |
 | POST   | `/api/budget`                  | Create budget    |
 | GET    | `/api/budget/{id}`             | Get budget       |
 | POST   | `/api/budget/{id}/transaction` | Add transaction  |
@@ -434,16 +418,10 @@ Contributions are welcome! Here's how you can help:
 
 ## 📧 Contact
 
-**Pratham Makhija**
+**Suryansh Singh**
 
-- GitHub: [@prthmmkhija1](https://github.com/prthmmkhija1)
+- GitHub: @suryansh-851
 
 ---
 
 <div align="center">
-
-### ⭐ Star this repo if you find it helpful!
-
-**Made with ❤️ for travelers everywhere**
-
-</div>
